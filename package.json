@@ -1,0 +1,41 @@
+{
+    "name": "memphisify",
+    "version": "1.0.2",
+    "description": "Turn backgrounds into geometric patterns",
+    "main": "dist/index.js",
+    "type": "module",
+    "files": [
+        "dist"
+    ],
+    "scripts": {
+        "build": "tsc",
+        "test": "vitest",
+        "prepublishOnly": "npm run build"
+    },
+    "keywords": [
+        "ui",
+        "design-system",
+        "web-components",
+        "custom-elements",
+        "frontend",
+        "html",
+        "css",
+        "styling",
+        "visual-patterns",
+        "ui-patterns",
+        "visual-styles",
+        "ui-effects",
+        "css-patterns",
+        "ui-themes",
+        "design-patterns",
+        "style-library",
+        "component-styling"
+    ],
+    "author": "Gabriel Ardèvol",
+    "license": "MIT",
+    "devDependencies": {
+        "jsdom": "^29.1.1",
+        "typescript": "^6.0.3",
+        "vitest": "^4.1.8"
+    }
+}
